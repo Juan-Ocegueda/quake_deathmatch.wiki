@@ -1,1 +1,1 @@
-Finally fixed the texture issue so ive implemented that to my map. I added some objects like beds, water tanks, generators with appropriate textures on the objects to. 
+Finally fixed the texture issue so ive implemented that to my map. I added some objects like beds, water tanks, generators with appropriate textures on the objects to. I also created another entrance to the vents by the garrison to not have any dead ends. 
