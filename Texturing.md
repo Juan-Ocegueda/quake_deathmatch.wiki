@@ -6,4 +6,4 @@ As you can see in the image above, the walls and the floors are made out of meta
 ## Guidance and Orientation
 Some areas like the armory or the water purification area had objects like lockers and tanks to give the player a sense of what room they are in. The armory of course has weapons and lockers. The bedrooms have beds and couches in them. Then the purification area of course has water tanks in it. 
 ![Screenshot (9)](https://user-images.githubusercontent.com/90341247/199643746-20c92e0d-2616-4768-946a-cd70df4fba7c.png)
-The image above me has water tanks to indicate that they are in the purification area
+The image above me has water tanks to indicate that they are in the purification area. They include shelves of cans and exhaust vents (bottom left) to imply that this is a working area. 
