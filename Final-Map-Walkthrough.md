@@ -15,4 +15,4 @@ I have finished the map and the final version can be found in the [releases](htt
 
 
 Click on the thumbnail below to watch a walkthrough of a video of bunker buster! 
- [![YouTube thumbnail](https://youtu.be/SBQqTdGgXxQ)
+ [![![Screenshot (11)](https://user-images.githubusercontent.com/90341247/199888908-8625273b-5e90-4c72-93de-37f1f0aa5ad8.png)](https://youtu.be/SBQqTdGgXxQ)
