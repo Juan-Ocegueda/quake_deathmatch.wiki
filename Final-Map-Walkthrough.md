@@ -1,10 +1,10 @@
 I have finished the map and the final version can be found in the [releases](https://github.com/Juan-Ocegueda/quake_deathmatch/releases)
 
-Here is a top view of the map
+## Here is a top view of the map
 
 <img width="658" alt="Screenshot 2022-11-03 233216" src="https://user-images.githubusercontent.com/90341247/199888520-73c082ef-5b8a-4dd8-9a88-52e2ae648e47.png">
 
-Here are some pictures of in engine screenshots of the map!
+## Here are some pictures of in engine screenshots of the map!
 ![Screenshot (13)](https://user-images.githubusercontent.com/90341247/199888871-ddab4891-f876-470f-b1a6-4875536f320a.png)
 
 
